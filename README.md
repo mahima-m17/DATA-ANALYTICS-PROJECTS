@@ -1,4 +1,4 @@
-# DATA-ANALYTICS-PROJECTS
+
 # Data Analytics Portfolio 📊
 
 Welcome to my Data Analytics Portfolio!
